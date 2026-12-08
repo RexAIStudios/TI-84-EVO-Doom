@@ -9,3 +9,5 @@ This uses ti draw to draw 3d objects. To use the latest version do not use the a
 doom.py (v1.2.0)
 
 Auto installer (v1.1.0)
+
+you can download the doom.py and the autoinstaller and replace the doom.py in the autoinstaller with the new one if needed.
