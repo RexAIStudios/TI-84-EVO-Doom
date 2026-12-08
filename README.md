@@ -8,3 +8,5 @@ By using Sonnet 5.5 i managed to port doom into a python script for the TI-84-EV
 It takes like 0.33 fps I MEAN ITS NOT LAGGY its just slow
 
 It uses ti draw to draw frames you set your own keybinds when you start.
+
+If your lazy you can just install the autodoom installer zip and run installdoom.bat
