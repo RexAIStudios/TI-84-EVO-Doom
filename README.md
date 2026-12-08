@@ -4,9 +4,8 @@ By using the power of Claude Sonnet 5.5 Medium i managed to port doom to a calcu
 This is AI GENERATED!!!
 (Claude Sonnet 5.5 Medium)
 
-By using Sonnet 5.5 i managed to port doom into a python script for the TI-84-EVO
-It takes like 0.33 fps I MEAN ITS NOT LAGGY its just slow
+This uses ti draw to draw 3d objects. To use the latest version do not use the autoinstaller it is downgraded.
 
-It uses ti draw to draw frames you set your own keybinds when you start.
+doom.py (v1.2.0)
 
-If your lazy you can just install the autodoom installer zip and run installdoom.bat
+Auto installer (v1.1.0)
